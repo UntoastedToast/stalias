@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.0",
-    "basecoat-css": "1.0.2",
+    "basecoat-css": "1.4.5",
     "tailwindcss": "^4.1.0"
   }
 }
