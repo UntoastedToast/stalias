@@ -1,9 +1,8 @@
 <!-- markdownlint-disable MD033 -->
-<p align="center">
-  <img src="docs/images/icon.svg" width="112" height="112" alt="stalias logo">
-</p>
-
-<h1 align="center">stalias</h1>
+<h1 align="center">
+  <img src="docs/images/logo-light.svg#gh-light-mode-only" alt="stalias" height="64">
+  <img src="docs/images/logo-dark.svg#gh-dark-mode-only" alt="stalias" height="64">
+</h1>
 
 <p align="center">
   <strong>Email aliases for Stalwart Mail Server, created from your password manager.</strong><br>
