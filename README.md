@@ -32,10 +32,8 @@ Use the web UI to search, filter, disable or delete aliases. Disabling an alias 
 Stalwart reject incoming mail with `550 Mailbox does not exist`.
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/dashboard-dark.png">
-    <img src="docs/images/dashboard-light.png" alt="The stalias dashboard with a mailbox's aliases" width="100%">
-  </picture>
+  <img src="docs/images/dashboard-light.png#gh-light-mode-only" alt="The stalias dashboard with a mailbox's aliases" width="100%">
+  <img src="docs/images/dashboard-dark.png#gh-dark-mode-only" alt="The stalias dashboard with a mailbox's aliases" width="100%">
 </p>
 
 - Works with Stalwart Community 0.16 or newer, using your existing mail server and ports.
