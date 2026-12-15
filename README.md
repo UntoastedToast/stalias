@@ -1,19 +1,29 @@
 <!-- markdownlint-disable MD033 -->
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.svg">
-    <img src="docs/images/logo-light.svg" alt="stalias" height="64">
-  </picture>
-</h1>
+<p align="center">
+  <img src="docs/images/icon.svg" width="112" height="112" alt="stalias logo">
+</p>
+
+<h1 align="center">stalias</h1>
+
+<p align="center">
+  <strong>Email aliases for Stalwart Mail Server, created from your password manager.</strong><br>
+  Self-hosted, in one small container.
+</p>
 
 <p align="center">
   <a href="https://github.com/UntoastedToast/stalias/releases"><img src="https://img.shields.io/github/v/release/UntoastedToast/stalias?include_prereleases&label=version" alt="Latest version"></a>
   <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/built%20with-Rust-dea584?logo=rust&logoColor=white" alt="Built with Rust"></a>
 </p>
 
-Email aliases for [Stalwart Mail Server](https://stalw.art), created from your password manager.
+<p align="center">
+  <a href="#quick-start">Quick start</a> |
+  <a href="docs/api.md">API reference</a> |
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
 
-stalias provides an [Addy.io](https://addy.io)-compatible API for Stalwart. It was built for
+---
+
+stalias provides an [Addy.io](https://addy.io)-compatible API for [Stalwart](https://stalw.art). It was built for
 Bitwarden's "Forwarded email alias" generator. Other clients can use it if they support a
 custom Addy.io server URL and the endpoints in the [API reference](docs/api.md).
 
@@ -49,7 +59,7 @@ with Coolify or Portainer. For production, use HTTPS and follow the
 [reverse proxy instructions](docs/configuration.md#reverse-proxy).
 
 Open `http://localhost:8080` and get the setup code with `docker logs stalias`.
-The browser wizard explains each of its four steps:
+The browser wizard walks you through four steps:
 
 1. Choose an admin password with 12 to 128 characters and no spaces. stalias rejects guessable and leaked passwords.
 2. Connect Stalwart using its URL and an API key with the [required permissions](docs/configuration.md#stalwart-api-key).
