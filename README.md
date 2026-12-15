@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/UntoastedToast/stalias/releases"><img src="https://img.shields.io/github/v/release/UntoastedToast/stalias?include_prereleases&label=version" alt="Latest version"></a>
+  <a href="https://github.com/UntoastedToast/stalias/releases"><img src="https://img.shields.io/github/v/release/UntoastedToast/stalias?include_prereleases&sort=semver" alt="Latest version"></a>
   <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/built%20with-Rust-dea584?logo=rust&logoColor=white" alt="Built with Rust"></a>
 </p>
 
